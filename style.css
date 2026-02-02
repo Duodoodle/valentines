@@ -1,0 +1,60 @@
+body {
+    background-color: #ffe6f2;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    margin: 0;
+  }
+
+  h1 {
+    color: #ff4d94;
+    font-size: 3em;
+    text-shadow: 2px 2px #ffcce0;
+    margin-bottom: 50px;
+    text-align: center;
+  }
+
+  .buttons {
+    display: flex;
+    gap: 30px;
+  }
+
+  button {
+    padding: 15px 35px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+
+  #yesBtn {
+    background-color: #ff80bf;
+    color: white;
+    box-shadow: 0 4px 10px rgba(255, 105, 180, 0.4);
+    margin-right:120px;
+  }
+
+  #yesBtn:hover {
+    background-color: #ff4da6;
+    transform: scale(1.1);
+  }
+
+  #noBtn {
+    margin-left: 120px;
+    background-color: #ffcce6;
+    color: #ff3385;
+    position: absolute;
+    box-shadow: 0 4px 10px rgba(255, 192, 203, 0.4);
+  }
+
+  #message {
+    margin-top: 30px;
+    font-size: 1.5em;
+    color: #ff3385;
+  }
+  
